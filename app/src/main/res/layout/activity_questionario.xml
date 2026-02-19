@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@android:color/white"
+    android:padding="20dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center_horizontal">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Pegada Sustentável 🌱"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:textColor="@android:color/holo_green_dark"
+            android:layout_marginBottom="20dp" />
+
+        <!-- Pergunta 1 -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Como você costuma se locomover?"
+            android:textSize="18sp"
+            android:layout_marginTop="10dp" />
+
+        <RadioGroup
+            android:id="@+id/rgTransporte"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <RadioButton
+                android:id="@+id/rbCarro"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Carro sozinho" />
+
+            <RadioButton
+                android:id="@+id/rbCarona"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Carona ou transporte público" />
+
+            <RadioButton
+                android:id="@+id/rbBicicleta"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Bicicleta ou a pé" />
+        </RadioGroup>
+
+        <!-- Pergunta 2 -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Com que frequência você consome carne?"
+            android:textSize="18sp"
+            android:layout_marginTop="10dp" />
+
+        <RadioGroup
+            android:id="@+id/rgCarne"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <RadioButton
+                android:id="@+id/rbDiario"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Diariamente" />
+
+            <RadioButton
+                android:id="@+id/rbAlgunsDias"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Alguns dias por semana" />
+
+            <RadioButton
+                android:id="@+id/rbRaramente"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Raramente ou nunca" />
+        </RadioGroup>
+
+        <!-- Pergunta 3 -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Você costuma separar o lixo reciclável?"
+            android:textSize="18sp"
+            android:layout_marginTop="10dp" />
+
+        <RadioGroup
+            android:id="@+id/rgRecicla"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <RadioButton
+                android:id="@+id/rbNunca"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Nunca" />
+
+            <RadioButton
+                android:id="@+id/rbAsVezes"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Às vezes" />
+
+            <RadioButton
+                android:id="@+id/rbSempre"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Sempre" />
+        </RadioGroup>
+
+        <!-- Botão -->
+        <Button
+            android:id="@+id/btnCalcular"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Calcular Pegada"
+            android:layout_marginTop="20dp"
+            android:backgroundTint="@android:color/holo_green_dark"
+            android:textColor="@android:color/white"
+             />
+
+    </LinearLayout>
+</ScrollView>
